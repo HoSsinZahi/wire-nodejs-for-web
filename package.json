@@ -1,0 +1,26 @@
+{
+  "name": "wire-nodejs-for-web",
+  "version": "1.0.0",
+  "description": "A professional Express.js starter for the Jile School Wire Node.js for Web challenge.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "express",
+    "nodejs",
+    "starter",
+    "commonjs",
+    "clean-architecture"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "compression": "^1.7.4",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "helmet": "^7.2.0",
+    "morgan": "^1.10.0"
+  }
+}
